@@ -6,5 +6,5 @@ test('Client Work section is visible', async ({ page }) => {
   await page.getByRole('link', { name: 'Services' }).click();
   await page.getByRole('link', { name: 'Explore Our Client Work' }).click();
 
-  await expect(page.getByText('Client Work', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Client Work' })).toBeVisible();
 });
